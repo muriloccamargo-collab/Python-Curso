@@ -1,3 +1,12 @@
+print()
+print()
+print("*************************************")
+print("| Programa idade de mês até minutos |")
+print("|           Versão 1.0              |")
+print("*************************************")
+print()
+print()
+
 idade = int(input("Qual a sua idade, em anos? "))
 meses = idade * 12
 dias = idade * 365
